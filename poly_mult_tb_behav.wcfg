@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="poly_mult_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="poly_mult_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="142.601 ns"></ZoomEndTime>
+      <Cursor1Time time="63.200 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="226"></NameColumnWidth>
+      <ValueColumnWidth column_width="92"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/poly_mult_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/rstn" type="logic">
+      <obj_property name="ElementShortName">rstn</obj_property>
+      <obj_property name="ObjectShortName">rstn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_controller_unit/dense_ld" type="logic">
+      <obj_property name="ElementShortName">dense_ld</obj_property>
+      <obj_property name="ObjectShortName">dense_ld</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_controller_unit/sparse_ld" type="logic">
+      <obj_property name="ElementShortName">sparse_ld</obj_property>
+      <obj_property name="ObjectShortName">sparse_ld</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/dense" type="array">
+      <obj_property name="ElementShortName">dense[15:0]</obj_property>
+      <obj_property name="ObjectShortName">dense[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/sparse_idx" type="array">
+      <obj_property name="ElementShortName">sparse_idx[0:2][3:0]</obj_property>
+      <obj_property name="ObjectShortName">sparse_idx[0:2][3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/out" type="array">
+      <obj_property name="ElementShortName">out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/NUM_SPARSE_IDX" type="array">
+      <obj_property name="ElementShortName">NUM_SPARSE_IDX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_SPARSE_IDX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/CLK_PERIOD" type="array">
+      <obj_property name="ElementShortName">CLK_PERIOD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_controller_unit/j" type="array">
+      <obj_property name="ElementShortName">j[3:0]</obj_property>
+      <obj_property name="ObjectShortName">j[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_controller_unit/i" type="array">
+      <obj_property name="ElementShortName">i[3:0]</obj_property>
+      <obj_property name="ObjectShortName">i[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_datapath_unit/idx_calc" type="array">
+      <obj_property name="ElementShortName">idx_calc[3:0]</obj_property>
+      <obj_property name="ObjectShortName">idx_calc[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_datapath_unit/result_reg" type="array">
+      <obj_property name="ElementShortName">result_reg[15:0]</obj_property>
+      <obj_property name="ObjectShortName">result_reg[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_datapath_unit/shifted" type="array">
+      <obj_property name="ElementShortName">shifted[0:15]</obj_property>
+      <obj_property name="ObjectShortName">shifted[0:15]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_datapath_unit/dense_reg" type="array">
+      <obj_property name="ElementShortName">dense_reg[0:15]</obj_property>
+      <obj_property name="ObjectShortName">dense_reg[0:15]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_controller_unit/state" type="array">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/poly_mult_tb/uut/poly_mult_datapath_unit/dense_done" type="logic">
+      <obj_property name="ElementShortName">dense_done</obj_property>
+      <obj_property name="ObjectShortName">dense_done</obj_property>
+   </wvobject>
+</wave_config>

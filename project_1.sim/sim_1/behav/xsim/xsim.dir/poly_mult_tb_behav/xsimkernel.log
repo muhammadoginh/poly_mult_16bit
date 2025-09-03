@@ -1,0 +1,4 @@
+Running: xsim.dir/poly_mult_tb_behav/xsimk.exe -simmode gui -wdb poly_mult_tb_behav.wdb -simrunnum 0 -socket 51928
+Design successfully loaded
+Design Loading Memory Usage: 9384 KB (Peak: 9384 KB)
+Design Loading CPU Usage: 62 ms
